@@ -1,0 +1,5 @@
+{
+  "name": "Generador de Oficios Judiciales CABA",
+  "description": "Genera oficios judiciales basados en demandas, contestaciones y autos de apertura a prueba para juzgados de CABA.",
+  "requestFramePermissions": []
+}
